@@ -1,0 +1,16 @@
+p({
+  "class":"foam.core.auth.User",
+  "id":42,
+  "spid":"recipes",
+  "lifecycleState":1,
+  "group":"system",
+  "firstName":"admin",
+  "middleName":"",
+  "lastName":"admin",
+  "email":"admin@cook.foamdev.com",
+  "userName":"admin",
+  "birthday":"1982-07-07T23:12:00.0Z",
+  "password":"DPlL4TZhMyU=:JJ02CVSO52RsRllgvtpOAab0ATYoKCRT88ZRiS1csYgZWJ3gOCq0aPlIENNWi4x3ydGXTW2QgDSAkKuaNrlCow==",
+  "emailVerified":true,
+  "loginEnabled":true
+})
